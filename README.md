@@ -3,7 +3,7 @@
 > **A modern Clinic Lead Management Dashboard designed to help healthcare providers manage patient leads, optimize follow-ups, and identify product insights through workflow analytics.**
 
 
-🌐 **Live Demo:** https://careflow-ewnmtdo59-ggiu.vercel.app/dashboard
+🌐 **Live Demo:** https://careflow-kappa.vercel.app/dashboard
 
 📂 **Repository:** https://github.com/raajsharma-spec/CareFlow-AI
 
