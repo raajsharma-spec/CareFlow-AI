@@ -320,11 +320,10 @@ Interested in
 - DevOps
 - SaaS Products
 
-GitHub:
-https://github.com/yourusername
+
 
 LinkedIn:
-https://linkedin.com/in/yourprofile
+https://www.linkedin.com/in/raaj-sharma-7a207b243/
 
 ---
 
